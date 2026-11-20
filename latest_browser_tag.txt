@@ -1,1 +1,1 @@
-browser-v2026.10.2
+browser-v2026.11.0
