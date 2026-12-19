@@ -264,6 +264,10 @@ jobs:
         run: npm run ${{ matrix.npm_command }}
         working-directory: browser-source/apps/browser
 
+      - name: Normalize extension archive name
+        run: mv "dist/oss-${{ matrix.archive_name }}" "dist/${{ matrix.archive_name }}"
+        working-directory: browser-source/apps/browser
+
       - name: Upload extension artifact
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         with:
